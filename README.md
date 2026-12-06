@@ -45,12 +45,12 @@ I used print `GROQ key`, changed the `GROQ key`, and checked other stuff until I
 
 ## 7. What I Learned
 
-- I learned how to...
-- I improved my understanding of...
-- I learned that...
+- I learned how to use GROQ AI API and GROQ key in my code, fix bug when ai toggle doesn't work, and use ai API in many ways.
+- I improved my understanding of using ai API and streamlit in my code.
+- I learned that ai API key is important in this code because without it, everything that uses ai doesn't work.
 
 ## 8. Future Improvements
 
-- [ ] Improvement 1
-- [ ] Improvement 2
-- [ ] Improvement 3
+- [ ] Learn how to use GROQ API key more easily.
+- [ ] Improve on my debugging skills.
+- [ ] Add more events to my program such as saving a hard problem for tomorrow.
