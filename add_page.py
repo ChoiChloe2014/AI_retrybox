@@ -26,6 +26,7 @@ def form_error(question, my_answer, correct_answer):
         return "Your answer is the same as the correct answer. This is not a mistake!"
     return None
 
+
 def save_new_card():
     """Callback for[Save card]. Validates the form, saves the card, and resets for inputs before redraw."
     It runs before page is redrawn, which is the only time the inputs can be cleared from code.

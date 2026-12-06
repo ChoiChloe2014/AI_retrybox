@@ -12,4 +12,3 @@ dependencies = [
     "streamlit>=1.66.0",
 ]
 
-

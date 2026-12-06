@@ -14,7 +14,6 @@ def read_secret(name, default):
         return default
 
 
-
 def name_error(name):
     if not name.isalnum():
         return "Use only letters and numbers in your name(no space or symbols)."

@@ -57,6 +57,7 @@ def get_api_key():
     except StreamlitSecretNotFoundError:
         return ""
 
+
 def check_mistake(card, use_ai: bool = True):
     """ Check the mistake type and provide a hint based on the
         card's note and answers. If an API key is provided, use the AI to determine the mistake type.
