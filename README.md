@@ -2,7 +2,9 @@
 
 ## 1. About This Project
 
-- This project is a streamlit application that helps you study, especially review. This project will help us to study better because it is way more easy and fun than just studying. 
+- This project is a streamlit application that helps you study, especially review. This project will help us to study better because it is way more easy and fun than just studying.
+- Data is only in session storage. So, if you close your browser, data will be deleted.
+- Try it:  https://ai-retrybox.streamlit.app/
 
 ## 2. Features
 
