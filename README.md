@@ -29,6 +29,7 @@ uv run streamlit run streamlit_app.py
 ```
 
 ## 5. Screenshots
+<img width="1920" height="1080" alt="ai-retry-box" src="https://github.com/user-attachments/assets/f6bb5cfe-35f5-443d-a058-f0eec6cf6ba3" />
 
 
 
