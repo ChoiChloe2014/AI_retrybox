@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-
+# Path to the 'data' folder in the current file's parent directory
 DATA_DIR = Path(__file__).parent / "data"
 
 def card_file(box_name):
