@@ -1,3 +1,6 @@
+"""
+Rule check is checking your mistakes based on the rules made. This does not involve using AI, so this can be used when AI does not work.
+"""
 NOTE_WORDS = {
 "Memory": ["forgot", "remember", "spell"],
 "Misreading": ["misread", "question", "asked"],
