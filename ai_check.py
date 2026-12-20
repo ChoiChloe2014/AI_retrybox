@@ -28,9 +28,11 @@ def ask_ai(api_key, instructions, prompt, keys):
         {"role": "system", "content": instructions},
         {"role": "user", "content": prompt},
     ]
+ # Program shuts down if you have an error. However, if you have try-except, your program will not shut down even when it has an error. Try: code you are willing to run. Except: what would happen to that code when it gets an error.
+ # About try-except: https://peps.python.org/pep-0341/
     try:
         # Response from the AI is expected to be a JSON object with the specified keys. If the response is not valid JSON or does not contain the expected keys, an AiError will be raised."""
-   
+   # What is JSON?: https://en.wikipedia.org/wiki/JSON#Syntax
         response = client.chat.completions.create(
             model=MODEL,
             messages=messages,
