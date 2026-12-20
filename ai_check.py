@@ -44,6 +44,7 @@ def ask_ai(api_key, instructions, prompt, keys):
         raise AiError("Check the AI key, model name, and internet connection, then try again.")
 
     # the AI sometimes forgets a key, so check before using it
+ #  keys = ["mistake_type", "hint", "twin_question", "twin_answer"]
     for key in keys:
         # If the key is not in the result, raise an AiError indicating that the AI gave a strange answer."""
         if key not in result:
